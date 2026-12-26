@@ -1,0 +1,16 @@
+{
+  "name": "grokbot-video-pipeline",
+  "version": "0.1.0",
+  "description": "Vertical 9:16 video recipes rendered locally with HyperFrames, GSAP and FFmpeg, plus automated QA and contact sheets.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "demo": "python3 pipeline/render_video.py --config examples/demo_shock_zoom.json --out out/demo_shock_zoom.mp4",
+    "qa": "python3 pipeline/qa_check.py out/demo_shock_zoom.mp4 --config examples/demo_shock_zoom.json",
+    "test": "python3 -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "hyperframes": "^0.10.72"
+  }
+}

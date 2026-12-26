@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+node_modules/
+
+# generated work and renders
+.work/
+out/
+*.mp4
+*.mov
+*.webm
+*_sheet.png
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/

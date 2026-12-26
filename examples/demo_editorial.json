@@ -1,0 +1,60 @@
+{
+  "name": "demo_editorial",
+  "template": "editorial_parallax",
+  "duration": 17,
+  "author_position": "middle",
+  "palette": {
+    "background": "#111111",
+    "background_alt": "#1C1C1C",
+    "accent": "#F59E0B",
+    "text": "#F5F5F4",
+    "muted": "#A8A29E"
+  },
+  "copy": {
+    "author": "by Alex Rivera",
+    "kicker": "Workflow notes",
+    "hook": [
+      "Stop rewriting",
+      "the same brief."
+    ],
+    "headline": "Brief builder",
+    "badge": "Before / after",
+    "summary": [
+      "Draft in seconds",
+      "Edit in your voice"
+    ],
+    "bridge_kicker": "Made with",
+    "bridge": "HTML, GSAP and FFmpeg",
+    "closing": "Write once.\nShip everywhere.",
+    "handle": "@your_channel",
+    "disclaimer": "Demo copy. Replace with your own brand text."
+  },
+  "screen_recording": null,
+  "media": {
+    "placeholder": true,
+    "placeholder_style": "chat",
+    "placeholder_labels": {
+      "title": "YOUR SCREEN RECORDING",
+      "steps": [
+        "1 · Open",
+        "2 · Ask",
+        "3 · Answer"
+      ]
+    }
+  },
+  "audio": {
+    "mode": "ambient",
+    "fade_in": 0.5,
+    "fade_out": 1.2
+  },
+  "guardrails": {
+    "forbidden_terms": [
+      "lorem",
+      "placeholder text",
+      "TODO"
+    ],
+    "required_strings": [
+      "by Alex Rivera"
+    ]
+  }
+}

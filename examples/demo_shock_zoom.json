@@ -1,0 +1,61 @@
+{
+  "name": "demo_shock_zoom",
+  "template": "shock_zoom",
+  "duration": 17.5,
+  "author_position": "opening",
+  "palette": {
+    "background": "#0D1117",
+    "background_alt": "#161B22",
+    "accent": "#22C55E",
+    "text": "#FFFFFF",
+    "muted": "#9CA3AF"
+  },
+  "copy": {
+    "author": "Alex Rivera presents...",
+    "kicker": "Product demo",
+    "hook": [
+      "Too many tabs open?",
+      "Ask once."
+    ],
+    "headline": "Focus app",
+    "badge": "Live walkthrough",
+    "summary": [
+      "One question in",
+      "One clear answer out"
+    ],
+    "bridge_kicker": "Available on",
+    "bridge": "Web · Desktop · Mobile",
+    "closing": "Less switching.\nMore doing.",
+    "handle": "@your_channel",
+    "disclaimer": "Demo copy. Replace with your own brand text."
+  },
+  "screen_recording": null,
+  "intro_clip": null,
+  "media": {
+    "placeholder": true,
+    "placeholder_style": "app",
+    "placeholder_labels": {
+      "title": "YOUR SCREEN RECORDING",
+      "steps": [
+        "1 · Open",
+        "2 · Ask",
+        "3 · Answer"
+      ]
+    }
+  },
+  "audio": {
+    "mode": "ambient",
+    "fade_in": 0.6,
+    "fade_out": 1
+  },
+  "guardrails": {
+    "forbidden_terms": [
+      "lorem",
+      "placeholder text",
+      "TODO"
+    ],
+    "required_strings": [
+      "Alex Rivera"
+    ]
+  }
+}

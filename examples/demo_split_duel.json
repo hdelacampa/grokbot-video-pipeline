@@ -1,0 +1,59 @@
+{
+  "name": "demo_split_duel",
+  "template": "split_duel",
+  "duration": 18,
+  "author_position": "closing",
+  "palette": {
+    "background": "#0B1220",
+    "background_alt": "#14213D",
+    "accent": "#FB7185",
+    "text": "#FFFFFF",
+    "muted": "#94A3B8"
+  },
+  "copy": {
+    "author": "by Alex Rivera",
+    "kicker": "Head to head",
+    "hook": [
+      "Manual setup",
+      "or one click?"
+    ],
+    "headline": "The one-click result",
+    "badge": "Comparison",
+    "left_label": "Manual",
+    "right_label": "One click",
+    "summary": [],
+    "bridge_kicker": "Try it on",
+    "bridge": "Web · Desktop · Mobile",
+    "closing": "Pick the faster path.",
+    "handle": "@your_channel",
+    "disclaimer": "Demo copy. Replace with your own brand text."
+  },
+  "screen_recording": null,
+  "media": {
+    "placeholder": true,
+    "placeholder_style": "app",
+    "placeholder_labels": {
+      "title": "YOUR SCREEN RECORDING",
+      "steps": [
+        "1 · Open",
+        "2 · Compare",
+        "3 · Decide"
+      ]
+    }
+  },
+  "audio": {
+    "mode": "ambient",
+    "fade_in": 0.6,
+    "fade_out": 1
+  },
+  "guardrails": {
+    "forbidden_terms": [
+      "lorem",
+      "placeholder text",
+      "TODO"
+    ],
+    "required_strings": [
+      "by Alex Rivera"
+    ]
+  }
+}

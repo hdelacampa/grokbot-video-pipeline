@@ -1,0 +1,2 @@
+# Only needed for contact sheets in pipeline/qa_check.py. Rendering itself uses the standard library.
+Pillow>=10.0
